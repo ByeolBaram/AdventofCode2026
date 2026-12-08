@@ -44,5 +44,6 @@ int main()
                 counts[counts.size() - 2].first * 
                 counts[counts.size() - 3].first
              << std::endl;
+             
     return 0;
 }
