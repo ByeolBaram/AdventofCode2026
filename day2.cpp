@@ -12,6 +12,7 @@ int main()
 
     std::string optimal = "rvbgyo"; //Part 2: optimal is just reversed except start from r
 
+    //Part 2
     sort(path.begin(), path.end(),
         [&](char a, char b)
         {
@@ -19,6 +20,7 @@ int main()
         }
     );
 
+    //Part One originally placed the cin >> path here in a while loop
     for(char c : path)
     {
         int target = colors.find(c);
